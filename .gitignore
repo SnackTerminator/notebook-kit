@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.bak_*
+*.sync-conflict-*
+_run/
+.DS_Store
+Thumbs.db

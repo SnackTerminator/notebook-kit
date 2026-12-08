@@ -1,0 +1,16 @@
+# carrier.yaml — 库实例身份（升级不覆盖本文件）
+# 三层身份：人（principal）｜ 库实例（instance）｜ 宿主（host）。换任何一层，不该动另外两层。
+
+principal:
+  principal_id: p_pending        # p_<uuid>；建库时由安装器生成；这是「记录属于谁」，永远不变
+  name: 待填                      # 主人怎么称呼自己（可空）
+
+instance:
+  instance_id: i_pending          # i_<uuid>；建库时生成；跟着这份库走（被克隆 ⇒ 分身）
+  created: 待安装日
+  schema: notebook-root/1
+
+host:
+  last_host: h_pending            # 最近一次接入的宿主 h_<uuid>；建库时置 h_none（尚未接入任何宿主）
+  last_seen: 待填                  # ISO 时间
+  trust: []                       # 有写权的 host_id 列表；空列表 = 所有宿主默认只读
